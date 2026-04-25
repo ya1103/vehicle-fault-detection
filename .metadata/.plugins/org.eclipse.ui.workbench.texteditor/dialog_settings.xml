@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<section name="java.lang.Class">
+		<item key="replaceBarOpen" value="true"/>
+		<list key="findhistory">
+			<item value="portc"/>
+			<item value="uart_byte"/>
+			<item value="uart_received"/>
+			<item value="systemStatus"/>
+			<item value="cli"/>
+			<item value="lcd"/>
+			<item value="5"/>
+			<item value="55"/>
+			<item value="pb2"/>
+			<item value="UART_tempReceived"/>
+			<item value="light_intensity"/>
+		</list>
+		<list key="replacehistory">
+			<item value="UART_distReceived"/>
+			<item value="UART_tempReceived"/>
+		</list>
+	</section>
+</section>
